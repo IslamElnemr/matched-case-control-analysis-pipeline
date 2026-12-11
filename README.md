@@ -1,5 +1,7 @@
 # Matched Case-Control Study: Comparison and Logistic Regression Pipeline (R)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097497.svg)](https://doi.org/10.5281/zenodo.25097497)
+
 A reproducible R workflow for a **1:1 matched case-control study** (`n = 130`; 65 cases, 65 controls) with skewed laboratory outcomes and a rare binary outcome. It is demonstrated on thyroid function, thyroid autoimmunity and thyroid ultrasound findings in inflammatory bowel disease (IBD) versus healthy controls.
 
 > **Data notice:** Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.
