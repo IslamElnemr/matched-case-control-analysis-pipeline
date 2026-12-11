@@ -1,0 +1,6 @@
+"Model","OR","Lower_95CI","Upper_95CI","P_value","Events","N"
+"Unadjusted (profile-likelihood CI)",1.33,0.46,3.96,"0.594",16,130
+"Adjusted for age",1.59,0.54,4.9,"0.400",16,130
+"Adjusted for age and sex",1.59,0.54,4.89,"0.406",16,130
+"Firth penalised, adjusted for age",1.55,0.55,4.61,"0.408",16,130
+"Conditional logistic, matched pairs",1.33,0.46,3.84,"0.594",16,130

@@ -1,0 +1,131 @@
+"Participant_ID","Match_ID","Group","Age_years","Sex","Social_level","Height_cm","Weight_kg","SBP_mmHg","DBP_mmHg","Family_history_thyroid","TSH_mIU_L","Free_T3_pg_mL","Free_T4_ng_dL","Anti_TPO_IU_mL","TRAb_IU_L","Thyroid_US_abnormal","IBD_type","IBD_duration_years","Fecal_calprotectin_ug_g","Medication_category","Any_thyroid_abnormality","Thyroid_dysfunction","Thyroid_function_pattern","TRAb_positive","Anti_TPO_positive","Free_T4_abnormal","Free_T3_abnormal","TSH_abnormal","BMI_kg_m2"
+"SYN-001",1,"IBD",35,"Female","Middle",170.6,76.7,133,64,0,0.794,6.47,2.43,16.2,0.86,1,"Ulcerative colitis",8.2,201,"Biologic therapy",1,0,"Euthyroid",0,0,1,1,0,26.4
+"SYN-070",1,"Control",38,"Female","Middle",162.9,57.4,89,90,0,1.007,3.67,1.17,5.3,0.54,0,,,,,0,0,"Euthyroid",0,0,0,0,0,21.6
+"SYN-002",2,"IBD",23,"Female","High",155.4,76.5,141,96,0,3.018,2.25,0.76,21.6,0.26,0,"Ulcerative colitis",6.1,270,"Corticosteroid",0,0,"Euthyroid",0,0,0,0,0,31.7
+"SYN-072",2,"Control",23,"Female","Middle",162,64.6,130,94,0,2.881,3.86,1.51,5.7,0.5,0,,,,,0,0,"Euthyroid",0,0,0,0,0,24.6
+"SYN-003",3,"IBD",32,"Male","Middle",170.9,67.5,115,60,1,0.919,3.88,2.4,50,0.7,0,"Crohn disease",0.2,233,"5-ASA",1,0,"Euthyroid",0,1,1,0,0,23.1
+"SYN-111",3,"Control",32,"Male","Low",179.4,88.3,134,67,0,2.324,1.89,1.32,11.2,0.34,0,,,,,0,0,"Euthyroid",0,0,0,0,0,27.4
+"SYN-004",4,"IBD",31,"Female","Middle",154.6,58.2,130,76,0,2.104,2.93,0.95,9,0.25,0,"Crohn disease",3,532,"Immunomodulator",0,0,"Euthyroid",0,0,0,0,0,24.4
+"SYN-100",4,"Control",32,"Female","Middle",149.9,56.2,116,74,0,1.11,3.64,1.44,6,0.39,0,,,,,0,0,"Euthyroid",0,0,0,0,0,25
+"SYN-005",5,"IBD",27,"Male","Middle",170.7,73.4,134,71,1,0.05,3.46,1.39,129.7,0.42,0,"Crohn disease",2.4,186,"Biologic therapy",1,1,"Subclinical hyperthyroidism",0,1,0,0,1,25.2
+"SYN-121",5,"Control",27,"Male","Low",166.8,85.1,127,79,0,2.848,2.39,1.45,22.3,0.28,0,,,,,0,0,"Euthyroid",0,0,0,0,0,30.6
+"SYN-006",6,"IBD",20,"Male","Low",175.6,66.1,92,66,1,2.874,2.81,1.05,92,0.38,0,"Ulcerative colitis",5.9,79,"5-ASA",1,0,"Euthyroid",0,1,0,0,0,21.4
+"SYN-074",6,"Control",21,"Male","Low",182.6,87.7,105,72,0,1.827,2.7,1.2,35.4,0.98,0,,,,,1,0,"Euthyroid",0,1,0,0,0,26.3
+"SYN-007",7,"IBD",27,"Male","Low",170,69.6,119,81,0,0.695,3.52,1.14,8.3,0.51,0,"Ulcerative colitis",3.3,70,"Biologic therapy",0,0,"Euthyroid",0,0,0,0,0,24.1
+"SYN-083",7,"Control",28,"Male","Middle",168.2,60.7,111,70,0,1.764,2.63,1.01,29,0.47,0,,,,,0,0,"Euthyroid",0,0,0,0,0,21.5
+"SYN-008",8,"IBD",24,"Male","Middle",178.3,99.8,109,73,0,1.837,3.64,1.95,17.1,2.37,0,"Crohn disease",2.2,149,"Biologic therapy",1,0,"Euthyroid",1,0,1,0,0,31.4
+"SYN-075",8,"Control",24,"Male","Middle",183.1,106.1,130,86,0,2.655,2.88,0.96,10.7,0.57,0,,,,,0,0,"Euthyroid",0,0,0,0,0,31.6
+"SYN-009",9,"IBD",32,"Female","High",151.9,72.7,119,88,0,1.141,3.07,1.27,11.8,0.36,0,"Crohn disease",2.6,308,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,31.5
+"SYN-114",9,"Control",32,"Female","Low",149.6,55.3,119,76,0,0.63,3.98,1.58,107.3,0.85,0,,,,,1,0,"Euthyroid",0,1,0,0,0,24.7
+"SYN-010",10,"IBD",29,"Male","Middle",171.4,67.4,108,65,1,7.3,2.56,0.77,144.2,0.23,0,"Crohn disease",1.1,431,"5-ASA",1,1,"Subclinical hypothyroidism",0,1,0,0,1,22.9
+"SYN-088",10,"Control",29,"Male","High",183.9,97.1,128,80,0,1.061,2.81,1.41,9,1.03,0,,,,,0,0,"Euthyroid",0,0,0,0,0,28.7
+"SYN-011",11,"IBD",29,"Female","Middle",166.6,76.8,129,94,0,2.744,2.96,0.88,8.3,0.16,0,"Ulcerative colitis",2.8,506,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,27.7
+"SYN-087",11,"Control",29,"Female","Middle",154.5,74.1,133,85,0,0.478,2.97,0.45,12.1,0.25,0,,,,,1,1,"Subclinical hyperthyroidism",0,0,1,0,1,31
+"SYN-012",12,"IBD",27,"Male","Low",183.5,79,112,76,0,0.584,2.31,0.89,2.6,0.37,0,"Crohn disease",2.9,203,"Biologic therapy",0,0,"Euthyroid",0,0,0,0,0,23.5
+"SYN-110",12,"Control",28,"Male","Low",176.1,88.5,123,63,0,1.284,2.99,1.18,8.8,0.47,0,,,,,0,0,"Euthyroid",0,0,0,0,0,28.5
+"SYN-013",13,"IBD",30,"Male","Middle",172.2,74.2,105,65,0,8.858,2.67,0.97,12.7,0.35,0,"Ulcerative colitis",1.9,297,"5-ASA",1,1,"Subclinical hypothyroidism",0,0,0,0,1,25
+"SYN-126",13,"Control",30,"Male","High",177.8,78.2,124,74,0,2.732,2.95,1,11,0.24,0,,,,,0,0,"Euthyroid",0,0,0,0,0,24.7
+"SYN-014",14,"IBD",30,"Female","Low",163.1,73.6,131,74,0,0.325,2.94,0.94,29.2,0.37,0,"Crohn disease",6.1,381,"Combination therapy",1,1,"Subclinical hyperthyroidism",0,0,0,0,1,27.7
+"SYN-078",14,"Control",31,"Female","Middle",149.4,46.5,113,90,0,2.611,2.83,1.11,53.4,0.47,0,,,,,1,0,"Euthyroid",0,1,0,0,0,20.8
+"SYN-015",15,"IBD",20,"Male","Middle",186,97.8,122,72,1,1.836,2.77,0.86,76.3,0.29,0,"Crohn disease",0.5,342,"Combination therapy",1,0,"Euthyroid",0,1,0,0,0,28.3
+"SYN-076",15,"Control",22,"Male","Low",170,85.3,125,90,0,3.389,1.77,0.99,6.4,1.21,0,,,,,1,1,"Low T3 pattern",0,0,0,1,0,29.5
+"SYN-016",16,"IBD",38,"Female","Middle",148.2,67.1,136,61,0,3.124,3.74,1.59,12.7,0.43,0,"Ulcerative colitis",2,106,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,30.6
+"SYN-122",16,"Control",24,"Female","Middle",163.5,58.4,119,72,0,2.406,3.19,1.44,11.6,0.34,0,,,,,0,0,"Euthyroid",0,0,0,0,0,21.8
+"SYN-017",17,"IBD",36,"Male","Middle",179.7,89,124,93,0,3.163,2.46,0.94,3.8,0.31,0,"Ulcerative colitis",6.6,238,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,27.6
+"SYN-090",17,"Control",35,"Male","Middle",183.1,100,122,73,0,3.401,2.92,0.99,140,0.83,1,,,,,1,0,"Euthyroid",0,1,0,0,0,29.8
+"SYN-018",18,"IBD",33,"Female","High",155.5,55.1,138,87,0,16.967,2.23,0.59,21.2,0.33,0,"Ulcerative colitis",2.4,322,"5-ASA",1,1,"Overt hypothyroidism",0,0,1,0,1,22.8
+"SYN-112",18,"Control",33,"Female","Middle",172.1,56.7,102,62,0,2.323,1.64,0.95,10.3,0.17,0,,,,,1,1,"Low T3 pattern",0,0,0,1,0,19.1
+"SYN-019",19,"IBD",26,"Female","Middle",155.2,56,116,79,0,2.791,3.11,0.99,12.5,2.22,0,"Crohn disease",6,143,"Corticosteroid",1,0,"Euthyroid",1,0,0,0,0,23.2
+"SYN-080",19,"Control",27,"Female","Middle",158.4,58.1,133,74,1,1.157,2.77,1.22,86.1,0.23,1,,,,,1,0,"Euthyroid",0,1,0,0,0,23.2
+"SYN-020",20,"IBD",36,"Female","Low",162.6,49.3,110,63,0,3.166,2.92,0.97,8.7,0.5,0,"Crohn disease",7,287,"Corticosteroid",0,0,"Euthyroid",0,0,0,0,0,18.6
+"SYN-113",20,"Control",40,"Female","High",180.6,96.6,130,68,1,17.966,2.54,0.26,23.4,0.35,1,,,,,1,1,"Overt hypothyroidism",0,0,1,0,1,29.6
+"SYN-021",21,"IBD",30,"Male","Middle",176.9,87.9,128,82,0,2.055,3.12,0.83,7.7,0.18,0,"Ulcerative colitis",7.7,189,"Corticosteroid",0,0,"Euthyroid",0,0,0,0,0,28.1
+"SYN-093",21,"Control",29,"Male","Middle",179.1,91.4,131,85,0,3.117,2.31,1.07,5.9,0.16,0,,,,,0,0,"Euthyroid",0,0,0,0,0,28.5
+"SYN-022",22,"IBD",31,"Female","Middle",170.5,90.9,134,68,0,2.741,2.95,0.98,8.2,0.3,0,"Ulcerative colitis",2.6,482,"Biologic therapy",0,0,"Euthyroid",0,0,0,0,0,31.3
+"SYN-106",22,"Control",32,"Female","Middle",164.2,48.9,99,74,0,2.129,3.29,1.4,20.3,0.48,0,,,,,0,0,"Euthyroid",0,0,0,0,0,18.1
+"SYN-023",23,"IBD",22,"Female","High",169.3,57.2,132,83,1,3.081,2.88,0.91,152.5,0.25,0,"Crohn disease",6.3,267,"Corticosteroid",1,0,"Euthyroid",0,1,0,0,0,20
+"SYN-081",23,"Control",22,"Female","Middle",149.2,55.3,118,76,1,1.531,3.85,1.67,11.7,0.55,0,,,,,0,0,"Euthyroid",0,0,0,0,0,24.8
+"SYN-024",24,"IBD",39,"Male","Middle",177.1,80.4,121,85,0,3,2.46,0.92,6,0.24,0,"Ulcerative colitis",6.8,171,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,25.6
+"SYN-128",24,"Control",23,"Female","Middle",162.4,84.1,129,68,1,3.528,2.69,1.44,65.9,0.34,1,,,,,1,0,"Euthyroid",0,1,0,0,0,31.9
+"SYN-025",25,"IBD",32,"Male","Middle",189.1,100.1,121,81,0,0.867,3.89,1.42,4,1.01,1,"Ulcerative colitis",10.9,127,"Combination therapy",1,0,"Euthyroid",0,0,0,0,0,28
+"SYN-069",25,"Control",33,"Male","Low",182.6,96.8,120,87,0,3.393,2.36,1.28,7.7,0.38,0,,,,,0,0,"Euthyroid",0,0,0,0,0,29
+"SYN-026",26,"IBD",40,"Female","High",147.1,58.2,142,74,0,1.994,3.84,1.94,20.1,0.49,0,"Ulcerative colitis",10.1,105,"Biologic therapy",0,0,"Euthyroid",0,0,1,0,0,26.9
+"SYN-123",26,"Control",21,"Female","Low",162.7,54,91,74,1,2.603,2.92,1.19,39.5,0.24,1,,,,,1,0,"Euthyroid",0,1,0,0,0,20.4
+"SYN-027",27,"IBD",39,"Male","Low",163.7,55.4,109,75,1,1.509,2.76,0.95,10.7,0.45,0,"Crohn disease",3.4,424,"Combination therapy",0,0,"Euthyroid",0,0,0,0,0,20.7
+"SYN-092",27,"Control",22,"Female","Middle",158,62.7,126,73,0,1.671,3.17,1.44,77.9,0.78,0,,,,,1,0,"Euthyroid",0,1,0,0,0,25.1
+"SYN-028",28,"IBD",32,"Female","Middle",160.3,52.9,139,81,0,1.951,4.43,2.9,5.5,0.7,1,"Ulcerative colitis",6.4,131,"Combination therapy",1,0,"Euthyroid",0,0,1,1,0,20.6
+"SYN-115",28,"Control",32,"Female","Middle",156.1,56.2,131,70,0,0.788,3.57,1.47,11.6,0.33,0,,,,,0,0,"Euthyroid",0,0,0,0,0,23.1
+"SYN-029",29,"IBD",36,"Male","Middle",171,88.4,114,79,0,2.375,2.79,0.91,5,0.4,0,"Crohn disease",2.7,315,"Corticosteroid",0,0,"Euthyroid",0,0,0,0,0,30.2
+"SYN-127",29,"Control",26,"Male","Middle",182.4,84.7,131,71,0,1.032,2.64,1.45,6.8,0.35,0,,,,,0,0,"Euthyroid",0,0,0,0,0,25.5
+"SYN-030",30,"IBD",39,"Female","High",146.8,55.1,112,76,0,0.766,3.61,1.42,113.6,1.21,0,"Crohn disease",10.9,1367,"Combination therapy",1,0,"Euthyroid",0,1,0,0,0,25.6
+"SYN-129",30,"Control",22,"Female","Low",158.8,58.5,114,86,0,13.978,1.83,1.41,12.9,1.18,0,,,,,1,1,"Subclinical hypothyroidism",0,0,0,0,1,23.2
+"SYN-031",31,"IBD",28,"Female","High",172.6,94.8,125,89,0,2.477,2.34,0.98,60.6,0.23,0,"Ulcerative colitis",2.9,452,"Biologic therapy",1,0,"Euthyroid",0,1,0,0,0,31.8
+"SYN-105",31,"Control",28,"Female","Middle",160.3,48.8,124,70,0,2.559,3.31,1.43,6.2,0.54,0,,,,,0,0,"Euthyroid",0,0,0,0,0,19
+"SYN-032",32,"IBD",32,"Female","Middle",155.7,52.9,125,75,0,2.128,3.22,1.06,17,0.41,0,"Ulcerative colitis",5.9,126,"Biologic therapy",0,0,"Euthyroid",0,0,0,0,0,21.8
+"SYN-118",32,"Control",32,"Female","Middle",160.7,56.5,108,69,0,1.173,2.45,1.13,12.8,0.24,0,,,,,0,0,"Euthyroid",0,0,0,0,0,21.9
+"SYN-033",33,"IBD",30,"Female","Low",159.5,76,117,90,0,2.013,2.38,0.74,10.2,0.92,0,"Ulcerative colitis",6.6,439,"Combination therapy",0,0,"Euthyroid",0,0,0,0,0,29.9
+"SYN-099",33,"Control",31,"Female","Middle",154.9,53.3,135,87,0,2.42,2.57,1.15,12.4,0.42,0,,,,,0,0,"Euthyroid",0,0,0,0,0,22.2
+"SYN-034",34,"IBD",34,"Female","High",160.1,74.5,115,68,0,2.76,3.47,1.18,7.5,0.5,1,"Ulcerative colitis",5.9,593,"5-ASA",1,0,"Euthyroid",0,0,0,0,0,29.1
+"SYN-125",34,"Control",35,"Female","Low",158,71.7,129,87,0,2.259,2.58,0.94,8.4,0.56,0,,,,,0,0,"Euthyroid",0,0,0,0,0,28.7
+"SYN-035",35,"IBD",33,"Male","Middle",172.7,73.9,111,76,0,2.329,3.19,1.2,5.1,1.38,0,"Crohn disease",5.9,163,"Combination therapy",0,0,"Euthyroid",0,0,0,0,0,24.8
+"SYN-079",35,"Control",35,"Male","Middle",180.7,73.4,105,65,0,2.907,2.8,1.27,11.4,0.28,0,,,,,0,0,"Euthyroid",0,0,0,0,0,22.5
+"SYN-036",36,"IBD",38,"Male","Middle",173.6,88.7,136,84,1,2.174,3.65,1.52,16.3,0.31,0,"Ulcerative colitis",5.1,224,"Biologic therapy",0,0,"Euthyroid",0,0,0,0,0,29.4
+"SYN-120",36,"Control",22,"Male","Low",164.8,80.9,115,90,0,0.497,2.61,1.4,8.4,1.16,0,,,,,1,1,"Subclinical hyperthyroidism",0,0,0,0,1,29.8
+"SYN-037",37,"IBD",35,"Female","Middle",163.5,67.6,97,72,0,1.727,3.17,0.97,20,0.5,0,"Ulcerative colitis",8.8,251,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,25.3
+"SYN-085",37,"Control",39,"Female","Middle",162.5,78.5,91,76,0,2.069,3.13,1.31,14.1,0.52,0,,,,,0,0,"Euthyroid",0,0,0,0,0,29.7
+"SYN-038",38,"IBD",25,"Female","Low",168.5,67.3,94,65,0,2.025,2.53,0.76,16.7,0.35,0,"Crohn disease",3,350,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,23.7
+"SYN-077",38,"Control",25,"Female","Middle",166.7,80.5,136,64,0,2.167,3.68,1.22,3.8,0.61,0,,,,,0,0,"Euthyroid",0,0,0,0,0,29
+"SYN-039",39,"IBD",35,"Female","Middle",156.9,62.9,109,85,0,0.728,3.73,1.18,18.2,0.32,0,"Crohn disease",1.5,424,"Immunomodulator",0,0,"Euthyroid",0,0,0,0,0,25.6
+"SYN-096",39,"Control",39,"Female","Middle",164.7,74,125,80,0,1.658,3.5,1.4,6.3,0.24,0,,,,,0,0,"Euthyroid",0,0,0,0,0,27.3
+"SYN-040",40,"IBD",26,"Male","Low",175,73.7,129,66,0,9.257,2.91,1.1,8.1,0.36,0,"Ulcerative colitis",1.8,162,"5-ASA",1,1,"Subclinical hypothyroidism",0,0,0,0,1,24.1
+"SYN-108",40,"Control",26,"Male","Middle",164,63.2,124,87,0,2.105,3.45,1.22,12.6,0.54,0,,,,,0,0,"Euthyroid",0,0,0,0,0,23.5
+"SYN-041",41,"IBD",23,"Male","Low",176.4,75.1,127,70,0,2.31,3.81,1.51,4.9,2.11,1,"Ulcerative colitis",3,289,"Immunomodulator",1,0,"Euthyroid",1,0,0,0,0,24.1
+"SYN-066",41,"Control",23,"Male","Middle",169.2,88.6,120,76,0,2.199,1.86,1.01,19.1,0.78,0,,,,,0,0,"Euthyroid",0,0,0,0,0,30.9
+"SYN-042",42,"IBD",36,"Female","Middle",145.9,48.3,119,79,0,2.975,2.58,0.87,29.6,0.37,0,"Crohn disease",2.8,185,"Immunomodulator",0,0,"Euthyroid",0,0,0,0,0,22.7
+"SYN-107",42,"Control",25,"Female","Middle",149.4,43.9,124,68,1,1.243,2.48,1.23,109.1,0.89,1,,,,,1,0,"Euthyroid",0,1,0,0,0,19.7
+"SYN-043",43,"IBD",23,"Male","Middle",184.3,76.8,113,95,0,2.024,2.98,0.95,5.5,0.41,0,"Crohn disease",3.2,159,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,22.6
+"SYN-116",43,"Control",23,"Male","Middle",182.1,68.4,112,59,0,2.567,1.65,1.46,23.9,0.49,0,,,,,1,1,"Low T3 pattern",0,0,0,1,0,20.6
+"SYN-044",44,"IBD",33,"Female","Middle",157.5,73.7,135,79,0,1.839,3.53,1.03,8,0.85,0,"Crohn disease",5.9,610,"Biologic therapy",0,0,"Euthyroid",0,0,0,0,0,29.7
+"SYN-097",44,"Control",35,"Female","Middle",162.5,61.5,113,84,0,2.675,3.63,1.09,6.5,0.56,0,,,,,0,0,"Euthyroid",0,0,0,0,0,23.3
+"SYN-045",45,"IBD",26,"Female","Middle",168.4,65.7,126,89,0,2.932,2.82,0.96,14.3,0.31,0,"Ulcerative colitis",3.1,142,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,23.2
+"SYN-098",45,"Control",27,"Female","Middle",161.8,62.5,127,76,0,2.127,3.79,1.3,17.2,0.24,0,,,,,0,0,"Euthyroid",0,0,0,0,0,23.9
+"SYN-046",46,"IBD",38,"Female","High",151.4,54.1,135,61,0,2.831,2.95,1.01,140.8,0.36,0,"Ulcerative colitis",5.5,360,"5-ASA",1,0,"Euthyroid",0,1,0,0,0,23.6
+"SYN-130",46,"Control",24,"Female","High",150.3,53.4,125,78,0,1.209,3.38,1.51,6.9,0.28,0,,,,,0,0,"Euthyroid",0,0,0,0,0,23.6
+"SYN-047",47,"IBD",36,"Female","Low",154.1,47.7,125,75,0,1.893,3.08,1.21,13.2,0.37,0,"Ulcerative colitis",3.7,123,"Immunomodulator",0,0,"Euthyroid",0,0,0,0,0,20.1
+"SYN-073",47,"Control",24,"Female","Low",150.4,60.1,118,87,0,2.289,2.8,0.98,39.2,0.38,0,,,,,1,0,"Euthyroid",0,1,0,0,0,26.6
+"SYN-048",48,"IBD",29,"Female","Middle",170.6,95.4,131,66,0,2.822,3.44,1.54,16.3,0.54,1,"Ulcerative colitis",2.1,284,"5-ASA",1,0,"Euthyroid",0,0,0,0,0,32.8
+"SYN-094",48,"Control",29,"Female","Middle",158.1,49.7,115,74,0,1.757,3.32,1.15,56,1.17,0,,,,,1,0,"Euthyroid",0,1,0,0,0,19.9
+"SYN-049",49,"IBD",36,"Male","High",174.4,88.7,106,64,1,1.985,3.76,2.37,32.9,0.68,1,"Ulcerative colitis",6.3,316,"Immunomodulator",1,0,"Euthyroid",0,0,1,0,0,29.2
+"SYN-124",49,"Control",25,"Male","Low",180.5,83.6,131,70,0,3.183,1.96,1.15,12.6,0.39,0,,,,,0,0,"Euthyroid",0,0,0,0,0,25.7
+"SYN-050",50,"IBD",34,"Female","Middle",160.2,73.1,143,87,0,2.265,2.31,0.73,10,0.37,0,"Ulcerative colitis",7.8,509,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,28.5
+"SYN-091",50,"Control",36,"Female","Middle",170.8,49.4,99,81,0,3.206,2.78,1.17,10.2,0.32,0,,,,,0,0,"Euthyroid",0,0,0,0,0,16.9
+"SYN-051",51,"IBD",23,"Female","Low",166.4,47.6,111,81,0,15.899,2.42,0.91,40.6,0.35,1,"Ulcerative colitis",3.7,68,"5-ASA",1,1,"Subclinical hypothyroidism",0,1,0,0,1,17.2
+"SYN-089",51,"Control",23,"Female","Middle",163,77.3,114,86,0,3.151,3.26,1.29,10.5,0.34,0,,,,,0,0,"Euthyroid",0,0,0,0,0,29.1
+"SYN-052",52,"IBD",30,"Female","High",166.1,70.5,129,81,0,1.877,2.6,0.91,12.7,0.65,0,"Crohn disease",5.1,214,"Combination therapy",0,0,"Euthyroid",0,0,0,0,0,25.6
+"SYN-109",52,"Control",31,"Female","High",164.1,58.9,101,80,0,1.96,2.77,1.25,30.5,0.33,0,,,,,0,0,"Euthyroid",0,0,0,0,0,21.9
+"SYN-053",53,"IBD",25,"Male","Middle",175.2,90,101,69,0,2.944,3.07,1.15,6.6,0.6,0,"Crohn disease",3.8,92,"Combination therapy",0,0,"Euthyroid",0,0,0,0,0,29.3
+"SYN-068",53,"Control",25,"Male","Low",179.5,77.5,134,85,0,2.68,3.33,1.3,8.2,0.48,0,,,,,0,0,"Euthyroid",0,0,0,0,0,24.1
+"SYN-054",54,"IBD",34,"Male","Middle",188.2,101.5,114,67,0,2.856,3.37,1.38,11.9,0.59,0,"Ulcerative colitis",1.7,210,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,28.7
+"SYN-086",54,"Control",35,"Male","Low",168.3,73.8,104,75,0,2.209,3.64,1.53,6,0.28,0,,,,,0,0,"Euthyroid",0,0,0,0,0,26.1
+"SYN-055",55,"IBD",27,"Female","Middle",157.2,45.7,128,75,1,10.751,2.49,0.93,140.4,0.27,0,"Ulcerative colitis",9.4,208,"Combination therapy",1,1,"Subclinical hypothyroidism",0,1,0,0,1,18.5
+"SYN-084",55,"Control",28,"Female","High",165.2,87.5,99,73,0,2.72,3.24,1.24,18.3,0.31,0,,,,,0,0,"Euthyroid",0,0,0,0,0,32.1
+"SYN-056",56,"IBD",30,"Male","Middle",180.5,57,110,62,1,2.899,3.63,1.44,22.1,0.29,1,"Crohn disease",0.7,316,"5-ASA",1,0,"Euthyroid",0,0,0,0,0,17.5
+"SYN-103",56,"Control",31,"Male","Low",168,66.9,95,84,0,1.869,2.14,1.21,8.6,0.32,0,,,,,0,0,"Euthyroid",0,0,0,0,0,23.7
+"SYN-057",57,"IBD",23,"Male","Middle",188.4,77.3,112,96,1,2.224,2.46,0.92,12,0.16,0,"Crohn disease",3,1422,"Combination therapy",0,0,"Euthyroid",0,0,0,0,0,21.8
+"SYN-117",57,"Control",23,"Male","Middle",168.5,91.2,117,70,1,1.638,2.52,1.39,96.7,0.76,1,,,,,1,0,"Euthyroid",0,1,0,0,0,32.1
+"SYN-058",58,"IBD",24,"Male","Middle",170.5,58.9,99,75,0,2.975,3.45,1.37,8.6,0.67,1,"Ulcerative colitis",4.2,235,"Biologic therapy",1,0,"Euthyroid",0,0,0,0,0,20.3
+"SYN-101",58,"Control",24,"Male","Middle",182.2,108.2,134,69,1,1.113,2.11,1.53,34.1,0.24,0,,,,,0,0,"Euthyroid",0,0,0,0,0,32.6
+"SYN-059",59,"IBD",32,"Male","Middle",174.5,87.2,127,77,0,2.791,2.53,0.68,12.8,0.3,0,"Crohn disease",2.8,201,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,28.6
+"SYN-082",59,"Control",34,"Male","High",179.4,79.9,130,71,0,1.835,2.77,1.29,6,0.27,0,,,,,0,0,"Euthyroid",0,0,0,0,0,24.8
+"SYN-060",60,"IBD",24,"Female","Middle",160.4,69.9,119,68,0,2.501,2.59,0.81,146.4,0.45,0,"Ulcerative colitis",10.8,225,"Biologic therapy",1,0,"Euthyroid",0,1,0,0,0,27.2
+"SYN-067",60,"Control",24,"Female","Low",159,92.6,110,85,0,3.206,3.67,1.22,28.5,0.35,0,,,,,0,0,"Euthyroid",0,0,0,0,0,36.6
+"SYN-061",61,"IBD",31,"Male","Middle",169.6,95.4,104,84,0,2.029,2.35,0.9,8.4,0.5,0,"Crohn disease",4.3,505,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,33.2
+"SYN-102",61,"Control",32,"Male","Middle",179.6,90.3,118,76,0,2.763,2.85,1.22,7.2,0.36,0,,,,,0,0,"Euthyroid",0,0,0,0,0,28
+"SYN-062",62,"IBD",32,"Female","Middle",161,67.7,133,86,0,3.741,2.42,0.88,5.6,0.27,0,"Ulcerative colitis",3.3,209,"5-ASA",0,0,"Euthyroid",0,0,0,0,0,26.1
+"SYN-071",62,"Control",33,"Female","Middle",164.5,62.6,123,76,0,2.607,3.71,0.95,15,0.77,0,,,,,0,0,"Euthyroid",0,0,0,0,0,23.1
+"SYN-063",63,"IBD",30,"Female","High",174.5,78.7,124,83,0,2.971,3.06,1.07,105.7,0.75,1,"Ulcerative colitis",11,89,"Biologic therapy",1,0,"Euthyroid",0,1,0,0,0,25.8
+"SYN-095",63,"Control",32,"Female","Low",153.2,76,109,87,0,0.528,3.37,1.22,7.1,0.52,0,,,,,0,0,"Euthyroid",0,0,0,0,0,32.4
+"SYN-064",64,"IBD",30,"Male","Middle",171.7,94.4,115,77,0,2.704,2.44,1.04,7.8,0.31,0,"Crohn disease",2.7,210,"Combination therapy",0,0,"Euthyroid",0,0,0,0,0,32
+"SYN-104",64,"Control",29,"Male","Middle",179.9,75.1,140,74,0,2.072,2.54,1.29,6.8,0.99,0,,,,,0,0,"Euthyroid",0,0,0,0,0,23.2
+"SYN-065",65,"IBD",22,"Male","Low",176.2,81.4,119,89,0,15.952,1.26,0.41,6,0.26,0,"Crohn disease",3.6,230,"Combination therapy",1,1,"Overt hypothyroidism",0,0,1,1,1,26.2
+"SYN-119",65,"Control",22,"Male","Low",180.9,72.2,127,88,0,3.336,2.35,0.96,8.7,0.6,0,,,,,0,0,"Euthyroid",0,0,0,0,0,22.1

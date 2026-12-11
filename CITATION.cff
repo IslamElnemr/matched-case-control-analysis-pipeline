@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Matched Case-Control Study: Comparison and Logistic Regression Pipeline (R)"
+abstract: "Reproducible R pipeline for a 1:1 matched case-control study: Wilcoxon tests with Hodges-Lehmann shifts, age-adjusted median regression, unadjusted, adjusted and Firth logistic regression, conditional logistic regression and McNemar analysis of matched pairs."
+authors:
+  - family-names: "Elnemr"
+    given-names: "Islam Elsayed"
+    orcid: "https://orcid.org/0000-0002-4415-7304"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/IslamElnemr/matched-case-control-analysis-pipeline"
+keywords:
+  - "biostatistics"
+  - "R"
+  - "reproducible research"
+  - "synthetic data"
+  - "case-control study"
+  - "matched design"
+  - "conditional logistic regression"
+  - "Firth regression"
+  - "quantile regression"
+  - "Hodges-Lehmann"
+  - "thyroid"
+  - "inflammatory bowel disease"

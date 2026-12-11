@@ -1,0 +1,5 @@
+"Outcome","Median_difference_IBD_vs_Control","Lower_95CI","Upper_95CI","P_value"
+"TSH_mIU_L",0.125,-0.346,0.596,"0.603"
+"Free_T3_pg_mL",0.143,-0.105,0.391,"0.261"
+"Free_T4_ng_dL",-0.268,-0.359,-0.177,"<0.001"
+"Anti_TPO_IU_mL",1.264,-2.936,5.463,"0.556"

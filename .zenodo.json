@@ -1,0 +1,27 @@
+{
+  "title": "Matched Case-Control Study: Comparison and Logistic Regression Pipeline (R)",
+  "description": "Reproducible R pipeline for a 1:1 matched case-control study: Wilcoxon tests with Hodges-Lehmann shifts, age-adjusted median regression, unadjusted, adjusted and Firth logistic regression, conditional logistic regression and McNemar analysis of matched pairs. Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Elnemr, Islam Elsayed",
+      "orcid": "0000-0002-4415-7304"
+    }
+  ],
+  "keywords": [
+    "biostatistics",
+    "R",
+    "reproducible research",
+    "synthetic data",
+    "case-control study",
+    "matched design",
+    "conditional logistic regression",
+    "Firth regression",
+    "quantile regression",
+    "Hodges-Lehmann",
+    "thyroid",
+    "inflammatory bowel disease"
+  ]
+}
